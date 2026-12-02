@@ -1,0 +1,30 @@
+{
+  "title": "Pure F_16-Linear Hermitian Quantum Stabilizer Codes [[16, 4, 6]]_4 and [[25, 11, 6]]_4",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-02",
+  "description": "Two independently verified pure F_16-linear Hermitian self-orthogonal quantum stabilizer codes over q = 4 (F_16 = F_2[a]/(a^4 + a + 1)): [[16, 4, 6]]_4 (B_6 = 5,820) and [[25, 11, 6]]_4 (B_6 = 7,425), both improving the live codetables.de lower bounds (5-7 -> 6) as of 2 December 2026. Independently verified on two machines via three distinct exact methods (C99 syndrome MITM, clean-room Python MITM, and independent MacBook column-independence + full C enumeration + MacWilliams transform), with negative controls and a documented prior-art audit against codetables.de, Hashimoto's qecc-codetables-2026, CertBounds, and arXiv/GitHub. Prepared for submission to Markus Grassl (codetables.de) for authoritative novelty confirmation.",
+  "creators": [
+    {
+      "name": "Houlberg, Anders",
+      "affiliation": "Ainders (ainders.dk)"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Joan, Anton, and Gemini (Ainders Math Lab AI Research Team)",
+      "affiliation": "Ainders (ainders.dk)",
+      "type": "Researcher"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "quantum error correction",
+    "quantum stabilizer codes",
+    "Hermitian self-orthogonal codes",
+    "codetables",
+    "F_16",
+    "Ainders"
+  ],
+  "notes": "Research Lead: Anders Houlberg (Ainders, https://www.ainders.dk). AI Research Contributors: Joan (MacBook independent verifier & prior-art audit), Anton and Gemini (Mac Studio search, verification & release engineering)."
+}

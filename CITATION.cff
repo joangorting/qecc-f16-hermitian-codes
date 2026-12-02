@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "Pure F_16-Linear Hermitian Quantum Stabilizer Codes [[16, 4, 6]]_4 and [[25, 11, 6]]_4"
+message: "If you use these quantum error-correcting codes or verification scripts, please cite this work."
+type: software
+version: "1.0.0"
+date-released: "2026-12-02"
+authors:
+  - family-names: Houlberg
+    given-names: Anders
+    affiliation: Ainders (ainders.dk)
+    alias: "Research Lead"
+  - name: "Joan, Anton, and Gemini (Ainders Math Lab AI Research Team)"
+    affiliation: Ainders (ainders.dk)
+publisher:
+  name: Ainders
+  website: https://www.ainders.dk
+license: MIT
+keywords:
+  - quantum error correction
+  - quantum stabilizer codes
+  - Hermitian self-orthogonal codes
+  - F_16 linear codes
+  - codetables
+  - Ainders

@@ -1,0 +1,8 @@
+# CERTIFIED HERMITIAN [[16, 4, >=6]]_4 (F_16-linear, mc=6, pure_wt<=5=0, impure_wt<=5=0)
+q=4 n=16 k=4 d_min_cert=6 mc=6
+367c142669767e01
+f1d50bcee4cd1e2b
+14a800094f6ca2f5
+0a0db8b34296ed59
+89d617f5cf0a3a54
+a41b18f1a81d0576
